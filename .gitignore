@@ -1,0 +1,19 @@
+# Python Virtual Environments
+venv/
+env/
+keylogger_env/
+
+# Captured Keystroke Logs & Output Reports (Sensitive Local Data)
+keylogs.txt
+*.log
+
+# Python Bytecode & Cache Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & OS Specific Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
