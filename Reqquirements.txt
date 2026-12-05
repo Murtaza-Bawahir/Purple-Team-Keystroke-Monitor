@@ -1,5 +1,0 @@
-# Core Input Hooking & Event Listener (X11 / Linux evdev)
-pynput==1.8.2
-
-# Endpoint Process, Memory Map & File Descriptor Inspection
-psutil==7.2.2
